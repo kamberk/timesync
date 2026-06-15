@@ -22,8 +22,8 @@ Radi na **Windows 7 SP1 do Windows 11**.
 
 ## Preuzimanje (gotova aplikacija)
 
-Gotov `.exe` se preuzima sa stranice **[Releases](../../releases)** (desna strana,
-ili kartica „Releases" na vrhu).
+Gotov `.exe` se preuzima sa stranice **bin/Release** (desna strana,
+ili kartica "bin/Release" na vrhu).
 
 Preuzmi `TimeSync.exe`, pokreni ga **kao administrator** (desni klik → „Pokreni kao
 administrator"). Pri prvom pokretanju otvara se prozor za podešavanja sa već
