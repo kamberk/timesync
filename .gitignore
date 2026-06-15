@@ -1,0 +1,21 @@
+# Build izlazi
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Debug fajlovi
+*.pdb
+
+# NuGet (ako se kasnije doda)
+packages/
+*.nupkg
+
+# Razno
+*.log
+Thumbs.db
+.DS_Store
+BUILD.md

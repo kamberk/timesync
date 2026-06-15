@@ -3,8 +3,6 @@
 Lagana Windows aplikacija koja automatski sinhronizuje sistemsko vreme i čuva
 regionalna podešavanja računara. Radi tiho u sistemskoj traci (system tray).
 
-Razvio **BKC Soft**.
-
 ---
 
 ## Šta radi
